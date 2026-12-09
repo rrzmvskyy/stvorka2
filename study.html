@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учебный раздел — Створка</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header class="site-header">
+    <div class="container header-inner">
+        <a class="logo" href="index.html">Створка</a>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Этапы и отзывы</a></li>
+                <li><a href="form.html">Заявка</a></li>
+                <li><a class="active" href="study.html">Учебный раздел</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Учебный раздел</h1>
+            <p class="section-lead">
+                Данные о студенте, образовательной программе, руководителе и менеджере
+                загружаются из файла data/data.json.
+            </p>
+
+            <ul class="page-nav">
+                <li><a href="#program">Образовательная программа</a></li>
+                <li><a href="#student">Студент</a></li>
+                <li><a href="#head">Руководитель программы</a></li>
+                <li><a href="#manager">Менеджер программы</a></li>
+                <li><a href="#top">К началу</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===== Образовательная программа ===== -->
+    <section class="section" id="program">
+        <div class="container">
+            <h2 class="section-title">Образовательная программа</h2>
+            <!-- Сюда study.js вставит данные из JSON -->
+            <div class="card" id="program-content">
+                <!-- Данные появятся после загрузки JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Студент ===== -->
+    <section class="section" id="student">
+        <div class="container">
+            <h2 class="section-title">Студент</h2>
+            <!-- Сюда study.js вставит данные из JSON -->
+            <div class="person" id="student-content">
+                <!-- Данные появятся после загрузки JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Руководитель ===== -->
+    <section class="section" id="head">
+        <div class="container">
+            <h2 class="section-title">Руководитель образовательной программы</h2>
+            <div class="person" id="head-content">
+                <!-- Данные появятся после загрузки JSON -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Менеджер ===== -->
+    <section class="section" id="manager">
+        <div class="container">
+            <h2 class="section-title">Менеджер образовательной программы</h2>
+            <div class="person" id="manager-content">
+                <!-- Данные появятся после загрузки JSON -->
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        © 2026 Створка · Установка дверей
+    </div>
+</footer>
+
+<!-- Скрипт, который читает JSON и заполняет блоки выше -->
+<script src="js/study.js"></script>
+
+</body>
+</html>

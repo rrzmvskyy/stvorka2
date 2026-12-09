@@ -1,0 +1,336 @@
+/* ============================================
+   ОБЩИЕ СТИЛИ САЙТА «СТВОРКА»
+   Здесь собраны все стили для всех страниц.
+   ============================================ */
+
+/* Сброс стандартных отступов браузера */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основные настройки страницы */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #222;
+    background-color: #f5f5f5;
+}
+
+/* Ссылки без подчёркивания по умолчанию */
+a {
+    color: #1a5f9e;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Картинки не вылезают за края */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Общий контейнер — ограничивает ширину контента */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ============================================
+   ШАПКА И НАВИГАЦИЯ
+   ============================================ */
+
+.site-header {
+    background-color: #1a3a5c;
+    color: #fff;
+    padding: 12px 0;
+    position: sticky; /* шапка прилипает к верху при прокрутке */
+    top: 0;
+    z-index: 100;
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo:hover {
+    text-decoration: none;
+    color: #cce0f5;
+}
+
+/* Список пунктов меню */
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+}
+
+.nav-list a {
+    color: #d0e0f0;
+    padding: 4px 0;
+}
+
+.nav-list a:hover {
+    color: #fff;
+}
+
+/* Текущая страница выделяется */
+.nav-list a.active {
+    color: #fff;
+    font-weight: bold;
+    border-bottom: 2px solid #f0c040;
+}
+
+/* ============================================
+   ОСНОВНОЙ КОНТЕНТ
+   ============================================ */
+
+main {
+    padding: 24px 0 40px;
+    min-height: 60vh;
+}
+
+.section {
+    margin-bottom: 32px;
+}
+
+.section-title {
+    font-size: 28px;
+    margin-bottom: 12px;
+    color: #1a3a5c;
+}
+
+.section-lead {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 16px;
+}
+
+/* Навигация внутри страницы (якоря) */
+.page-nav {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin: 16px 0 24px;
+    padding: 12px;
+    background: #e8f0f8;
+    border-radius: 6px;
+}
+
+.page-nav a {
+    color: #1a5f9e;
+    font-size: 15px;
+}
+
+/* Карточки (для этапов и отзывов) */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #1a3a5c;
+}
+
+.card p {
+    font-size: 15px;
+    color: #444;
+}
+
+.card .meta {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* Блок с людьми (студент, руководитель, менеджер) */
+.person {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.person img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.person-info h3 {
+    margin-bottom: 8px;
+    color: #1a3a5c;
+}
+
+.person-info p {
+    margin-bottom: 6px;
+}
+
+/* Форма */
+.form-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 24px;
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.radio-group label {
+    font-weight: normal;
+    display: inline-block;
+    margin-right: 16px;
+    margin-bottom: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #1a5f9e;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #154a7a;
+}
+
+/* Сообщение после отправки формы */
+.form-message {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 4px;
+    display: none;
+}
+
+.form-message.success {
+    background: #d4edda;
+    color: #155724;
+    display: block;
+}
+
+.form-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    display: block;
+}
+
+/* Подвал */
+.site-footer {
+    background: #1a3a5c;
+    color: #c0d0e0;
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+}
+
+.site-footer a {
+    color: #fff;
+}
+
+/* ============================================
+   АДАПТИВ — планшет и телефон
+   ============================================ */
+
+/* Планшет (до 768px) */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 24px;
+    }
+
+    .person {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .person img {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+/* Телефон (до 480px) */
+@media (max-width: 480px) {
+    .nav-list {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
